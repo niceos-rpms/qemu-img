@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.qemu.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "qemu-img",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "qemu-img"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "10.1.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "187ed9b5ec695a0e9021900c20f22d9e838ed9fd8fd22fdcd4db25be16522095"
+        }
+      ],
+      "purl": "pkg:rpm/qemu-img@10.1.0-1",
+      "type": "library",
+      "version": "10.1.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0517349b50ca73ebec2fa85b06050d5c463ca65c738833bd8fc1f15f180be51"
+        }
+      ],
+      "name": "qemu-10.1.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.qemu.org/qemu-10.1.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qemu-10.1.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.qemu.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "qemu-img",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "qemu-img"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "10.1.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "187ed9b5ec695a0e9021900c20f22d9e838ed9fd8fd22fdcd4db25be16522095"
+        }
+      ],
+      "purl": "pkg:rpm/qemu-img@10.1.0-1",
+      "type": "library",
+      "version": "10.1.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

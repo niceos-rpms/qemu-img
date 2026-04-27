@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "qemu-10.1.0.tar.xz",
+      "gost12": "31e0aaea6b72cc4fae870074e08c36f53321d21d9b11b1e28e107dc1cf0efcc8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "qemu-10.1.0.tar.xz",
+      "remote_url": "https://download.qemu.org/qemu-10.1.0.tar.xz",
+      "sha256": "e0517349b50ca73ebec2fa85b06050d5c463ca65c738833bd8fc1f15f180be51",
+      "size": 141999456,
+      "token": "https://download.qemu.org/qemu-10.1.0.tar.xz",
+      "wanted": "qemu-10.1.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "qemu-img",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "10.1.0-1",
+    "name": "qemu-img",
+    "release": "1",
+    "version": "10.1.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "qemu-img.spec",
+    "gost12": "8a60738ce9860ae337d170a94059cf0b14080f1db2bd053fe755503f143589ea",
+    "preprocessed_sha256": "af08f4dd5ae648af47b0d1ea25e02edc9d7b1760d23cbdd9c79efc1427c59494",
+    "sha256": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2"
+  }
+}

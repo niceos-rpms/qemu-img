@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:qemu-img:qemu-img:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "glib-devel",
+      "ninja-build",
+      "pixman-devel",
+      "python3-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/qemu-img@10.1.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "187ed9b5ec695a0e9021900c20f22d9e838ed9fd8fd22fdcd4db25be16522095",
+  "metadata_format": 2,
+  "package_dir": "qemu-img",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/qemu-img.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "qemu-10.1.0.tar.xz",
+        "gost12": "31e0aaea6b72cc4fae870074e08c36f53321d21d9b11b1e28e107dc1cf0efcc8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "qemu-10.1.0.tar.xz",
+        "remote_url": "https://download.qemu.org/qemu-10.1.0.tar.xz",
+        "sha256": "e0517349b50ca73ebec2fa85b06050d5c463ca65c738833bd8fc1f15f180be51",
+        "size": 141999456,
+        "token": "https://download.qemu.org/qemu-10.1.0.tar.xz",
+        "wanted": "qemu-10.1.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "10.1.0-1",
+    "gost12": "8a60738ce9860ae337d170a94059cf0b14080f1db2bd053fe755503f143589ea",
+    "license": "GPL-2.0-only",
+    "name_tag": "qemu-img",
+    "preprocessed_sha256": "af08f4dd5ae648af47b0d1ea25e02edc9d7b1760d23cbdd9c79efc1427c59494",
+    "release": "1",
+    "sha256": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2",
+    "summary": "QEMU disk image utility",
+    "url": "https://www.qemu.org",
+    "version": "10.1.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.qemu.org",
+      "www.qemu.org"
+    ]
+  }
+}

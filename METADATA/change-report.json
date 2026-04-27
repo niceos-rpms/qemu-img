@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "qemu-img",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "10.1.0-1",
+        "old": "10.1.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "qemu-img",
+        "old": "qemu-img"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "10.1.0",
+        "old": "10.1.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "qemu-10.1.0.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2",
+      "exists_in_core": true,
+      "new_sha256": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2",
+      "old_lock_sha256": "d486305c2eb89ee3e6b567175a3d4aebfc98dc0851509588b5566417e505cda2"
+    },
+    "spec_file": "qemu-img.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "qemu-img",
+  "run_id": "20260427T175349Z"
+}
